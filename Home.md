@@ -1,4 +1,4 @@
-This is my animatronic OctoSkull project. It is inspired by papercraft designer Methakura's OctoSkull papercraft. Here is a side by side picture of her Papaercraft and my animatronic project:
+This is my animatronic OctoSkull project. It is inspired by H.R. Giger's work and papercraft designer Methakura's OctoSkull papercraft. Here is a side by side picture of her Papaercraft and my animatronic project:
 
 ![Animatronic_octoskull](https://github.com/user-attachments/assets/35480357-565d-4985-833a-e7f81111822b)
 
